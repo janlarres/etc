@@ -60,7 +60,7 @@ actions:
     sed -i -E -e 's,^#!/usr/bin/env python$,#!/usr/bin/env python3,' /usr/local/bin/tzupdate
     cp {{@@ _dotdrop_dotpath @@}}/tzupdate/99-tzupdate /etc/NetworkManager/dispatcher.d/
     mkdir -p /etc/sudoers.d/
-    cp {{@@ _dotdrop_dotpath @@}}/tzupdate/tzupdate /etc/sudoers.d/
+    cp {{@@ _dotdrop_dotpath @@}}/tzupdate/tzupdate.sudoers /etc/sudoers.d/tzupdate
 config:
   backup: true
   banner: false
