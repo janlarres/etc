@@ -8,5 +8,5 @@ ACTION="$2"
 # [[ "$CONNECTION_ID" == some-vpn ]] && exit 0
 
 if [[ "$ACTION" == up ]]; then
-    sudo tzupdate
+    sudo /usr/local/bin/tzupdate
 fi
