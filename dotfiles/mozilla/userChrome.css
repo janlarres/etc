@@ -17,7 +17,6 @@
 
 /* Make the vertical tabs sidebar more compact */
 #tabbrowser-tabs[orient="vertical"] {
-    --tab-padding-block-end: 0 !important;
     & .tabbrowser-tab {
         padding-block: 0px !important;
     }
