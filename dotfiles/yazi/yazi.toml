@@ -75,6 +75,13 @@ prepend_fetchers = [
     { url = "*",  run  = "cloudbadge", group = "cloudbadge" },
     { url = "*/", run  = "cloudbadge", group = "cloudbadge" },
 ]
+prepend_spotters = [
+  { mime = "audio/*", run = "spot-audio" },
+  { mime = "image/*", run = "spot-image" },
+  { mime = "video/*", run = "spot-video" },
+  { url = "*/", run = "spot" },
+  { url = "*", run = "spot" },
+]
 
 
 [select]

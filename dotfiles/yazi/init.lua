@@ -10,6 +10,16 @@ require("session"):setup {
 
 require("git"):setup({ order = 500 })
 require("cloudbadge"):setup()
+require("preview-audio"):setup()
+require("preview-font"):setup({
+    canvas_size = '750x800',
+    font_size = 64,
+})
+require("spot"):setup({
+    metadata_section = {
+        time_format = '%Y-%m-%d %H:%M:%S',
+    }
+})
 require("starship"):setup()
 
 -- https://github.com/sxyazi/yazi/blob/main/yazi-plugin/preset/components/linemode.lua
