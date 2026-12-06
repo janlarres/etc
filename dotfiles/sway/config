@@ -23,7 +23,7 @@ set $term kitty --single-instance
 # set $menu dmenu_path | dmenu | xargs swaymsg exec --
 # set $menu wmenu-run
 # set $menu fuzzel
-set $menu rofi -show combi
+set $menu rofi -show drun
 
 include /etc/sway/config-vars.d/*
 
