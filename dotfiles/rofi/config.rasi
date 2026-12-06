@@ -1,5 +1,5 @@
 configuration {
-    modi: "combi,ssh";
+    modi: "combi,ssh,drun";
     combi-modi: "drun,run";
     combi-hide-mode-prefix: true;
 
