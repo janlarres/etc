@@ -50,6 +50,7 @@ prepend_rules = [
 
 [plugin]
 prepend_preloaders = [
+    { url = "**/OneDrive*/**/*", run = "noop" },
     { mime = "{text/*,*/xml,*/javascript,*/wine-extension-ini,application/json,application/iso9660-image}", run = "lessfilter" },
 
     { mime = "application/epub+zip",           run = "thumbnailer epub",   for = "linux" },
@@ -70,17 +71,20 @@ append_previewers = [
     { url = "*", run = "lessfilter" },
 ]
 prepend_fetchers = [
+    # Use file extension to guess MIME type for remote files
+    # https://github.com/sxyazi/yazi/discussions/2651
+    { url = "**/OneDrive*/**/*", run = "mime-ext.remote", prio = "high", group = "mime" },
     { url = "*",  run  = "git", group = "git" },
     { url = "*/", run  = "git", group = "git" },
     { url = "*",  run  = "cloudbadge", group = "cloudbadge" },
     { url = "*/", run  = "cloudbadge", group = "cloudbadge" },
 ]
 prepend_spotters = [
-  { mime = "audio/*", run = "spot-audio" },
-  { mime = "image/*", run = "spot-image" },
-  { mime = "video/*", run = "spot-video" },
-  { url = "*/", run = "spot" },
-  { url = "*", run = "spot" },
+    { mime = "audio/*", run = "spot-audio" },
+    { mime = "image/*", run = "spot-image" },
+    { mime = "video/*", run = "spot-video" },
+    { url = "*/", run = "spot" },
+    { url = "*", run = "spot" },
 ]
 
 

@@ -3,6 +3,8 @@
 - url: https://github.com/yazi-rs/plugins
   path: git.yazi
 - url: https://github.com/yazi-rs/plugins
+  path: mime-ext.yazi
+- url: https://github.com/yazi-rs/plugins
   path: mount.yazi
 - url: https://github.com/yazi-rs/plugins
   path: smart-enter.yazi
