@@ -14,6 +14,7 @@ require("preview-audio"):setup()
 require("preview-font"):setup({
     canvas_size = '750x800',
     font_size = 64,
+    urls = {}
 })
 require("spot"):setup({
     metadata_section = {
